@@ -28,7 +28,7 @@ The more of them there are, the harder it is for models to learn. But if they ar
 Think about what phonemes in your languages sound like. And do not forget to highlight the stressed vowel individual characters.
 For English, secondary stress plays a small role, and I would single it out.
 
-### train G2P
+### G2P
 0. Open g2p/train.py and edit class Hparams(for other languages).
 1. Copy dictionary in folder g2p
 2. Run `python g2p`
